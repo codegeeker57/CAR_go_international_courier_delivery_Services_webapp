@@ -1,0 +1,611 @@
+/* Book Shipment Section */
+.book-shipment-page {
+  min-height: 80vh;
+}
+
+.booking {
+  padding: 80px 0;
+  background-color: white;
+}
+
+.booking-container {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: var(--light);
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title h2 {
+  font-size: 2.2rem;
+  color: var(--primary);
+  position: relative;
+  display: inline-block;
+  padding-bottom: 15px;
+}
+
+.section-title h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background-color: var(--secondary);
+}
+
+.form-section {
+  margin-bottom: 30px;
+}
+
+.form-section h3 {
+  font-size: 1.5rem;
+  color: var(--primary);
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--secondary);
+  padding-bottom: 10px;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.form-row .form-group {
+  flex: 1;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: var(--dark);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--accent);
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+.error-message {
+  color: var(--error);
+  font-size: 0.9rem;
+  margin-top: 5px;
+  display: none;
+}
+
+.error-message.show {
+  display: block;
+}
+
+/* Payment Options */
+.payment-options {
+  padding: 20px;
+  background-color: #fafafa;
+  border-radius: 4px;
+  margin-top: 20px;
+}
+
+.payment-options h4 {
+  font-size: 1.3rem;
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+.payment-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.payment-tab {
+  padding: 10px 20px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  color: var(--dark);
+  transition: all 0.3s;
+}
+
+.payment-tab.active {
+  background-color: var(--secondary);
+  color: white;
+  border-color: var(--secondary);
+}
+
+.payment-tab:hover {
+  background-color: #e0e0e0;
+}
+
+.payment-tab.active:hover {
+  background-color: var(--secondary);
+}
+
+.payment-content {
+  display: none;
+}
+
+.payment-content.active {
+  display: block;
+}
+
+.debit-card-form .form-group {
+  margin-bottom: 15px;
+}
+
+.debit-card-form .form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.debit-card-form input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+
+.debit-card-form input:focus {
+  border-color: var(--accent);
+  outline: none;
+}
+
+.upi-details p {
+  margin-bottom: 15px;
+  color: #666;
+}
+
+.upi-details input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+.upi-details .qr-placeholder {
+  width: 150px;
+  height: 150px;
+  background-color: #ddd;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.cod-details p {
+  margin-bottom: 15px;
+  color: #666;
+}
+
+.payment-security {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #666;
+  text-align: center;
+}
+
+/* Terms and Conditions Checkbox */
+.terms-group {
+  margin: 20px 0;
+  display: flex;
+  align-items: center;
+}
+
+.terms-group input[type="checkbox"] {
+  margin-right: 10px;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.terms-group label {
+  color: var(--dark);
+  font-size: 1rem;
+}
+
+.terms-link {
+  color: var(--accent);
+  text-decoration: underline;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.terms-link:hover {
+  color: #2980b9;
+}
+
+/* Modal Styles */
+.modal {
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  max-width: 600px;
+  max-height: 80vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.modal-content h2 {
+  font-size: 1.8rem;
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+.modal-content h3 {
+  font-size: 1.3rem;
+  color: var(--primary);
+  margin: 15px 0 10px;
+}
+
+.modal-content p, .modal-content li {
+  font-size: 0.95rem;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.modal-content ul {
+  list-style-type: disc;
+  margin-left: 20px;
+  margin-bottom: 10px;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.modal-buttons .btn {
+  padding: 10px 20px;
+  font-size: 0.95rem;
+}
+
+.btn {
+  padding: 12px 30px;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 1rem;
+  border: none;
+}
+
+.btn-primary {
+  background-color: var(--secondary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #219653;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(39, 174, 96, 0.4);
+}
+
+.btn-accept {
+  background-color: var(--secondary);
+  color: white;
+}
+
+.btn-accept:hover {
+  background-color: #219653;
+}
+
+.btn-decline {
+  background-color: var(--error);
+  color: white;
+}
+
+.btn-decline:hover {
+  background-color: #c0392b;
+}
+
+.btn-ok {
+  background-color: var(--secondary);
+  color: white;
+}
+
+.btn-ok:hover {
+  background-color: #219653;
+}
+
+.btn-download {
+  background-color: var(--accent);
+  color: white;
+}
+
+.btn-download:hover {
+  background-color: #2980b9;
+}
+
+/* Enhanced Success Modal Styles */
+.shipment-success-modal {
+  max-width: 700px;
+  max-height: 90vh;
+}
+
+.success-header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.success-icon {
+  font-size: 4rem;
+  margin-bottom: 15px;
+}
+
+.success-header h2 {
+  color: var(--success);
+  margin-bottom: 10px;
+}
+
+.success-message {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.shipment-details {
+  margin-bottom: 30px;
+}
+
+.tracking-section {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border-left: 4px solid var(--secondary);
+}
+
+.tracking-section h3 {
+  color: var(--primary);
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.tracking-number {
+  background-color: white;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  text-align: center;
+  border: 2px dashed var(--secondary);
+}
+
+.tracking-number strong {
+  font-size: 1.3rem;
+  color: var(--primary);
+  letter-spacing: 1px;
+}
+
+.booking-info p {
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+.package-info {
+  margin-bottom: 20px;
+}
+
+.package-info h3 {
+  color: var(--primary);
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+}
+
+.info-item .label {
+  font-weight: 500;
+  color: #666;
+}
+
+.info-item .value {
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.contact-info {
+  margin-bottom: 20px;
+}
+
+.contact-info h3 {
+  color: var(--primary);
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.contact-section {
+  background-color: #f8f9fa;
+  padding: 15px;
+  border-radius: 6px;
+}
+
+.contact-section h4 {
+  color: var(--secondary);
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+.contact-section p {
+  margin-bottom: 5px;
+  font-size: 0.95rem;
+}
+
+.important-notes {
+  background-color: #fff3cd;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 4px solid #ffc107;
+}
+
+.important-notes h3 {
+  color: #856404;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.important-notes ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.important-notes li {
+  margin-bottom: 8px;
+  padding-left: 20px;
+  position: relative;
+  color: #856404;
+  font-size: 0.95rem;
+}
+
+.important-notes li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: #ffc107;
+  font-weight: bold;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* CSS Variables */
+:root {
+  --primary: #2c3e50;
+  --secondary: #27ae60;
+  --accent: #3498db;
+  --light: #ecf0f1;
+  --dark: #2c3e50;
+  --success: #27ae60;
+  --error: #e74c3c;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .booking-container {
+    padding: 20px;
+  }
+  
+  .section-title h2 {
+    font-size: 1.8rem;
+  }
+  
+  .form-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .payment-tabs {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .payment-tab {
+    width: 100%;
+    text-align: center;
+  }
+  
+  .debit-card-form .form-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .modal-content, .shipment-success-modal {
+    width: 90%;
+    padding: 20px;
+    margin: 20px;
+  }
+  
+  .info-grid, .contact-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .modal-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .modal-buttons .btn {
+    width: 100%;
+  }
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate {
+  animation: fadeIn 0.6s ease-out;
+}
